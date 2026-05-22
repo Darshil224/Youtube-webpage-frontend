@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Grid Practice</title>
+  </head>
+  <body>
+    <div style="display: grid; grid-template-columns: 100px 100px">
+      <!-- it creates a 2-column grid, each column is 100px wide . it will place first div in the first column, then the second div in the second column . now if we have more divs than columns, they will wrap to the next row , since no. of columns is 2 . also the height of each row will be determined by the tallest item in that row . but the width is fixed as specified -->
+      <div style="background-color: lightblue">div 1</div>
+      <div style="background-color: lightpink">
+        div 2
+        <p>text extra</p>
+      </div>
+    </div>
+    <div
+      style="
+        display: grid;
+        grid-template-columns: 100px 100px 200px;
+        margin-top: 20px;
+      "
+    >
+      <div style="background-color: lightblue">100px</div>
+      <div style="background-color: lightpink">
+        100px
+        <p>text extra</p>
+      </div>
+      <div style="background-color: lightgreen">200px</div>
+      <div style="background-color: rgb(242, 90, 181)">
+        extra will be on new row 100px
+      </div>
+    </div>
+
+    <div
+      style="display: grid; grid-template-columns: 100px 1fr; margin-top: 20px"
+    >
+      <!--here 1fr means "one fraction" of the available space. basically 1fr takes up one part of the available(remaining) space -->
+      <div style="background-color: lightblue">100px</div>
+      <div style="background-color: lightpink">
+        1fr
+        <p>text extra</p>
+      </div>
+    </div>
+    <div
+      style="
+        display: grid;
+        grid-template-columns: 100px 1fr 1fr;
+        margin-top: 20px;
+      "
+    >
+      <!--here first column is 100px wide, then the remaining space is divided equally between the next two columns (since ratio is 1:1) -->
+      <div style="background-color: lightblue">100px</div>
+      <div style="background-color: lightpink">
+        1fr
+        <p>text extra</p>
+      </div>
+      <div style="background-color: rgb(15, 166, 231)">1fr</div>
+    </div>
+    <div
+      style="
+        display: grid;
+        grid-template-columns: 100px 1fr 2fr;
+        margin-top: 20px;
+      "
+    >
+      <!--here first column is 100px wide, then the remaining space is divided in the ratio 1:2 -->
+      <div style="background-color: lightblue">100px</div>
+      <div style="background-color: rgb(242, 57, 236)">1fr</div>
+      <div style="background-color: lightpink">
+        2fr
+        <p>text extra</p>
+      </div>
+      <div style="background-color: rgb(15, 166, 231)">extra (100px)</div>
+    </div>
+  </body>
+</html>
+<!-- why display: grid , is better than inline-block? Ans: Grid provides more control over the layout and alignment of elements, allowing for complex two-dimensional layouts that are difficult to achieve with inline-block. Also in grid the elements are aligned better, and no extra spacing is added between them. -->

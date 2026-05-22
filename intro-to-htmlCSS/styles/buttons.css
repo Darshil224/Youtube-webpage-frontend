@@ -1,0 +1,71 @@
+.subscribe-button {
+    background-color: rgb(179, 11, 11);
+    color: white;  
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px; 
+    /* The padding property is a shorthand property that sets the padding for all four sides of an element. In this case, the subscribe button has a padding of 10px on the top and bottom, and 16px on the left and right. This creates space between the content of the button (the text "SUBSCRIBE") and its border, making it look more visually appealing and easier to click. 
+    WHY PADDING IS BETTER OPTION THAN USING WIDTH AND HEIGHT? 
+    Ans: Using padding allows the button to adjust its size based on the content inside it, while using fixed width and height can lead to issues with responsiveness and may not accommodate different text lengths or font sizes. Padding provides flexibility and ensures that the button looks good across various devices and screen sizes.
+    */
+    border-radius: 2px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+    vertical-align: top;
+  }
+  .subscribe-button:hover{
+    opacity: 0.8;
+   }
+  /* hover is a pseudo-class that applies styles to an element when the user hovers over it with a pointing device, such as a mouse. In this case, when the user hovers over the subscribe button, its background color changes to rgb(180, 184, 176), providing visual feedback that the button is interactive. */
+  .subscribe-button:active {
+    opacity:0.5 ;
+  }
+  /* active is a pseudo-class that applies styles to an element when it is being activated by the user, such as when it is being clicked. In this case, when the user clicks on the subscribe button, its background color changes to rgb(180, 184, 176), providing visual feedback that the button is being activated. */
+
+  .join-button {
+    background-color: white;
+    color: rgb(3, 79, 159);
+    border: 1px solid rgb(3, 79, 159);
+    /* height: 36px;
+    width: 66px;  not using height and weight, instead using padding*/
+    padding-top: 9px;
+    padding-bottom: 9px;
+    padding-left: 16px;
+    padding-right: 16px; 
+    border-radius: 2px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: background-color 0.15s, color 0.15s;
+    vertical-align: top;
+  }
+  .join-button:hover {
+    background-color: rgb(3, 79, 159);
+    color: white;
+  }
+  .join-button:active {
+    opacity: 0.7;
+  }
+  .tweet-button {
+    background-color: rgb(29, 155, 240);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    border: none;
+    /* height: 36px;
+    width: 70px; */
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px; 
+    border-radius: 18px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: box-shadow 0.15s;
+    vertical-align: top;
+   
+  }
+  .tweet-button:hover {
+   box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.15);
+  }
