@@ -3,7 +3,7 @@
   <head>
     <title>Grid Practice</title>
   </head>
-  <body>
+  <body style="padding-bottom: 1000px">
     <div style="display: grid; grid-template-columns: 100px 100px">
       <!-- it creates a 2-column grid, each column is 100px wide . it will place first div in the first column, then the second div in the second column . now if we have more divs than columns, they will wrap to the next row , since no. of columns is 2 . also the height of each row will be determined by the tallest item in that row . but the width is fixed as specified -->
       <div style="background-color: lightblue">div 1</div>
@@ -70,6 +70,24 @@
         <p>text extra</p>
       </div>
       <div style="background-color: rgb(15, 166, 231)">extra (100px)</div>
+    </div>
+
+    <div
+      style="
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        margin-top: 20px;
+        column-gap: 20px;
+        row-gap: 40px;
+      "
+    >
+      <!--here first column is 100px wide, then the remaining space is divided in the ratio 1:2 -->
+      <div style="background-color: lightblue; height: 200px">1fr</div>
+      <div style="background-color: rgb(242, 57, 236); height: 200px">1fr</div>
+      <div style="background-color: lightpink; height: 200px">1fr</div>
+      <div style="background-color: lightpink; height: 200px">1fr</div>
+      <div style="background-color: lightblue; height: 200px">1fr</div>
+      <div style="background-color: rgb(242, 57, 236); height: 200px">1fr</div>
     </div>
   </body>
 </html>

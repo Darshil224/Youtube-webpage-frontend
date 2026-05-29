@@ -1,0 +1,17 @@
+p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+body {
+  font-family: Roboto, Arial;
+  /* here arial is a fallback font, in case the Roboto font fails to load.  */
+  /*We are using INHERITANCE:- means that child elements will inherit the font-family property from their parent element. Now in css, Inheritance works only for text-related properties like font-family, font-size, color, etc. and not for other properties like margin, padding, etc. */
+  /*now lemme remove font-family: Roboto, Arial; from all other elements, because it will be inherited */
+
+  margin: 0;
+  padding-top: 81px;
+  padding-left: 95px;
+  padding-right: 24px;
+  margin-bottom: 1000px;
+  background-color: rgb(247, 247, 247);
+}

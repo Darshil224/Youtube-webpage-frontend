@@ -8,115 +8,249 @@
       href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
-    <style>
-      p {
-        font-family: Roboto, Arial;
-        /* here arial is a fallback font, in case the Roboto font fails to load.  */
-        margin-top: 0;
-        margin-bottom: 0;
-      }
-      .thumbnail {
-        width: 300px;
-      }
-      .search-bar {
-        display: block;
-        /* css display property: block, inline, inline-block.  (block and inline-block are imp)
-      1) block means element takes up the full width of its container eg: by default <div>, <p> elements are block-level.
-      2) inline means element does not take up the full width and flows with the text . eg: by default <span> elements are inline-level.
-      3) inline-block means element behaves like an inline element but can have a width and height.
-      basically, inline-block = only takes up the space it needs.  eg: by default <button>, <input> and <img> elements are inline-block-level.
-      NOTE: The display property can be used to change the default behavior of elements. eg: TO CHANGE A <p> ELEMENT TO BEHAVE LIKE AN INLINE BLOCK ELEMENT, YOU WOULD SET ITS DISPLAY PROPERTY TO "INLINE BLOCK", and change display to block, if you want img or input to change to block from inline block.  */
-        margin-bottom: 20px;
-      }
-      .video-title {
-        margin-top: 0;
-        font-size: 14px;
-        font-weight: 500;
-        line-height: 20px;
-        margin-bottom: 12px;
-      }
-      .video-preview {
-        width: 300px;
-        display: inline-block;
-        vertical-align: top;
-        margin-right: 15px;
-      }
-      .channel-picture {
-        display: inline-block;
-        width: 50px;
-        vertical-align: top;
-      }
-      .video-info {
-        display: inline-block;
-        width: 200px;
-      }
-      .profile-picture {
-        width: 40px;
-        border-radius: 50px;
-      }
-      .thumbnail-row {
-        margin-bottom: 12px;
-      }
-      .video-author,
-      .video-stats {
-        font-size: 12px;
-        color: rgb(96, 96, 96);
-      }
-      .video-author {
-        margin-bottom: 4px;
-      }
-    </style>
+    <link rel="stylesheet" href="styles/general.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/video.css" />
+    <link rel="stylesheet" href="styles/sidebar.css" />
   </head>
   <body>
-    <input class="search-bar" type="text" placeholder="Search" />
+    <!-- SEMANTIC ELEMENTS:-
+     Semantic elements are HTML elements that clearly describe their meaning in a human-readable way. Basically they are same as div (exactly same), just that they give meaning to screen readers or search engines . examples are: <header>, <nav>, <main>, <section>, <article>, <aside>, <footer>. If you see these, they are just divs, but with semantic meaning. 1) <header> should be used for the top section of the page, containing the logo and navigation links. 2) <nav> should be used for the navigation links. 3) <main> should be used for the main content of the page. 4) <section> should be used for grouping related content. 5) <article> should be used for self-contained content that could stand alone. 6) <aside> should be used for content that is related to the main content but not essential to it. 7) <footer> should be used for the bottom section of the page, containing copyright information, links, etc. -->
+    <header class="header">
+      <div class="left-section">
+        <img class="hamburger-menu" src="icons/hamburger-menu.svg" alt="" />
+        <img class="youtube-logo" src="icons/youtube-logo.svg" alt="" />
+      </div>
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search" />
+        <button class="search-button">
+          <img class="search-icon" src="icons/search.svg" alt="Search Icon" />
+          <div class="tooltip">Search</div>
+        </button>
+        <button class="voice-search-button">
+          <img
+            class="voice-search-icon"
+            src="icons/voice-search-icon.svg"
+            alt="Microphone Icon"
+          />
+          <div class="tooltip">Search with your voice</div>
+        </button>
+      </div>
+      <div class="right-section">
+        <div class="upload-icon-container">
+          <img class="upload-icon" src="icons/upload.svg" alt="Upload Icon" />
+          <div class="tooltip">Create</div>
+        </div>
+        <div class="youtube-apps-icon-container">
+          <img
+            class="youtube-apps-icon"
+            src="icons/youtube-apps.svg"
+            alt="YouTube Apps Icon"
+          />
+          <div class="tooltip">YouTube apps</div>
+        </div>
 
-    <div class="video-preview">
-      <div class="thumbnail-row">
+        <div class="notifications-icon-container">
+          <img
+            class="notifications-icon"
+            src="icons/notifications.svg"
+            alt="Notifications Icon"
+          />
+          <div class="notifications-count">3</div>
+          <div class="tooltip">Notifications</div>
+        </div>
+
         <img
-          class="thumbnail"
-          src="thumbnails/thumbnail-1.webp"
-          alt="Video Thumbnail"
+          src="channel-pictures/my-channel.jpeg"
+          alt="my profile picture"
+          class="my-profile-picture"
         />
       </div>
-      <div>
-        <div class="channel-picture">
-          <img
-            class="profile-picture"
-            src="channel-pictures/channel-1.jpeg"
-            alt=""
-          />
-        </div>
-        <div class="video-info">
-          <p class="video-title">
-            Talking Tech and AI with Google CEO Sundar Pichai!
-          </p>
-          <p class="video-author">Marques Brownlee</p>
-          <p class="video-stats">3.4M views &#183; 6 months ago</p>
-        </div>
+    </header>
+
+    <nav class="sidebar">
+      <div class="sidebar-link">
+        <img src="icons/home.svg" alt="Home" />
+        <div>Home</div>
       </div>
-    </div>
-    <div class="video-preview">
-      <div class="thumbnail-row">
-        <img
-          class="thumbnail"
-          src="thumbnails/thumbnail-2.webp"
-          alt="Video Thumbnail"
-        />
+      <div class="sidebar-link">
+        <img src="icons/explore.svg" alt="Explore" />
+        <div>Explore</div>
       </div>
-      <div>
-        <div class="channel-picture">
-          <img
-            class="profile-picture"
-            src="channel-pictures/channel-2.jpeg"
-            alt=""
-          />
-        </div>
-        <div class="video-info">
-          <p class="video-title">Try Not To Laugh Challenge #9</p>
-          <p class="video-author">Markiplier</p>
-          <p class="video-stats">19M views &#183; 4 years ago</p>
-        </div>
+      <div class="sidebar-link">
+        <img src="icons/subscriptions.svg" alt="Subscriptions" />
+        <div>Subscriptions</div>
       </div>
-    </div>
+      <div class="sidebar-link">
+        <img src="icons/originals.svg" alt="Originals" />
+        <div>Originals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/youtube-music.svg" alt="YouTube Music" />
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/library.svg" alt="Library" />
+        <div>Library</div>
+      </div>
+    </nav>
+    <main>
+      <section class="video-grid">
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="thumbnails/thumbnail-1.webp"
+              alt="Video Thumbnail"
+            />
+            <div class="video-time">14:20</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="channel-pictures/channel-1.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="video-author">Marques Brownlee</p>
+              <p class="video-stats">3.4M views &#183; 6 months ago</p>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="thumbnails/thumbnail-2.webp"
+              alt="Video Thumbnail"
+            />
+            <div class="video-time">8:22</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="channel-pictures/channel-2.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <p class="video-title">Try Not To Laugh Challenge #9</p>
+              <p class="video-author">Markiplier</p>
+              <p class="video-stats">19M views &#183; 4 years ago</p>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="thumbnails/thumbnail-3.webp"
+              alt="Video Thumbnail"
+            />
+            <div class="video-time">9:13</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="channel-pictures/channel-3.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                Crazy Tik Toks Taken Moments Before DISASTER
+              </p>
+              <p class="video-author">SSSniperWolf</p>
+              <p class="video-stats">12M views &#183; 1 year ago</p>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="thumbnails/thumbnail-4.webp"
+              alt="Video Thumbnail"
+            />
+            <div class="video-time">22:09</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="channel-pictures/channel-4.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                The Simplest Math Problem No One Can Solve - Collatz Conjecture
+              </p>
+              <p class="video-author">Veritasium</p>
+              <p class="video-stats">18M views &#183; 4 months ago</p>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="thumbnails/thumbnail-5.webp"
+              alt="Video Thumbnail"
+            />
+            <div class="video-time">11:17</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="channel-pictures/channel-5.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                Kadane's Algorithm to Maximum Sum Subarray Problem
+              </p>
+              <p class="video-author">CS Dojo</p>
+              <p class="video-stats">519K views &#183; 5 years ago</p>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="thumbnails/thumbnail-6.webp"
+              alt="Video Thumbnail"
+            />
+            <div class="video-time">19:59</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="channel-pictures/channel-6.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                Anything You Can Fit In The Circle I’ll Pay For
+              </p>
+              <p class="video-author">MrBeast</p>
+              <p class="video-stats">141M views &#183; 1 year ago</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>

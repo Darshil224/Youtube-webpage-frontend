@@ -1,0 +1,161 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Flexbox Practice</title>
+  </head>
+  <body style="padding-bottom: 1000px">
+    <div style="display: flex; flex-direction: row">
+      <!-- flexbox is called flexbox because it allows for flexible box layout. -->
+      <div style="background-color: lightblue">
+        div1 extra text will increase in width
+      </div>
+      <div style="background-color: lightpink">
+        div2
+        <p>text</p>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: row; margin-top: 30px">
+      <!-- flexbox is called flexbox because it allows for flexible box layout. -->
+      <div style="background-color: lightblue; width: 100px">100px</div>
+      <div style="background-color: lightpink; flex: 1">flex:1 (=1fr)</div>
+    </div>
+
+    <div style="display: flex; flex-direction: row; margin-top: 30px">
+      <!-- flexbox is called flexbox because it allows for flexible box layout. -->
+      <div style="background-color: lightblue; width: 100px">100px</div>
+      <div style="background-color: lightpink; flex: 1">flex:1 (=1fr)</div>
+      <div style="background-color: lightgreen; flex: 2">flex:2 (=2fr)</div>
+    </div>
+    <p>
+      now let's change the order of elements, this will explain the difference
+      btw grid and flexbox. on changiing the order of elements, in flexbox the
+      elements will adjust accordingly, and the size will be determined by the
+      defined structure, but in grid the elements will not adjust accordingly,
+      and the size will be determined by the defined structure. also in flexbox
+      we can control the size of each element individually, whereas in grid we
+      have a more structured approach, we first define the grid structure and
+      then place the elements within it, but if we change the order, the
+      elements will adjust accordingly, and the size will be determined by the
+      defined structure. also in grid the elements are aligned better, and no
+      extra spacing is added between them, but in flexbox there can be some
+      extra spacing between elements if not handled properly. see below:-
+    </p>
+    <div style="display: flex; flex-direction: row; margin-top: 30px">
+      <!-- flexbox is called flexbox because it allows for flexible box layout. -->
+      <div style="background-color: lightpink; flex: 1">flex:1 (=1fr)</div>
+      <div style="background-color: lightblue; width: 100px">100px</div>
+
+      <div style="background-color: lightgreen; flex: 2">flex:2 (=2fr)</div>
+    </div>
+
+    <div
+      style="
+        display: flex;
+        flex-direction: row;
+        /* justify-content: start; by default it is start, it means the items will be packed toward the start of the flex-direction (left side for row, top side for column) 
+         justify-content: end; it means the items will be packed toward the end of the flex-direction (right side for row, bottom side for column) 
+        justify-content: center; it means the items will be centered along the flex-direction 
+        justify-content: space-between; 
+        justify-content: space-between; it means the items will be evenly distributed in the line; first item is on the start line, last item on the end line and the space between the items is distributed evenly */
+
+        justify-content: center;
+        margin-top: 30px;
+        height: 70px;
+        border-width: 2px;
+        border-style: solid;
+        border-color: gray;
+      "
+    >
+      <!-- flexbox is called flexbox because it allows for flexible box layout. -->
+      <div style="background-color: lightblue; width: 100px">100px</div>
+      <div style="background-color: lightpink; width: 100px">100px</div>
+      <div style="background-color: lightgreen; width: 100px">100px</div>
+    </div>
+
+    <div
+      style="
+        display: flex;
+        flex-direction: row;
+
+        justify-content: space-between;
+        /*justify-content: space-between; it means the items will be evenly distributed in the line; first item is on the start line, last item on the end line and the space between the items is distributed evenly */
+
+        margin-top: 30px;
+        height: 70px;
+        border-width: 2px;
+        border-style: solid;
+        border-color: gray;
+      "
+    >
+      <!-- flexbox is called flexbox because it allows for flexible box layout. -->
+      <div style="background-color: lightblue; width: 100px">100px</div>
+      <div style="background-color: lightpink; width: 100px">100px</div>
+      <div style="background-color: lightgreen; width: 100px">100px</div>
+    </div>
+    <p>
+      now we learned to allign them horizontally using justify-content property
+      of flexbox. Now below we'll learn to align them vertically, using the
+      align-items property of flexbox:-.
+    </p>
+
+    <div
+      style="
+        display: flex;
+        flex-direction: row;
+        /* align-items: stretch; default value of align-items is stretch, it means the items will stretch to fill the container along the cross axis (perpendicular to the flex-direction) i.e. vertically for row, horizontally for column.
+        align-items: flex-start; it means the items will be aligned toward the start of the cross axis (top side for row, left side for column)
+        align-items: flex-end; it means the items will be aligned toward the end of the cross axis (bottom side for row, right side for column) */
+        align-items: center;
+        /* it means the items will be centered along the cross axis (vertically for row, horizontally for column)  */
+
+        margin-top: 30px;
+        height: 70px;
+        border-width: 2px;
+        border-style: solid;
+        border-color: gray;
+      "
+    >
+      <!-- flexbox is called flexbox because it allows for flexible box layout. -->
+      <div style="background-color: lightblue; width: 100px">100px</div>
+      <div style="background-color: lightpink; width: 100px">100px</div>
+      <div style="background-color: lightgreen; width: 100px">100px</div>
+    </div>
+    <p>
+      now use both justify-content and align-items properties together.
+      justify-content: space-between; align-items: center; :-
+    </p>
+
+    <div
+      style="
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        /*justify-content: space-between; it means the items will be evenly distributed in the line; first item is on the start line, last item on the end line and the space between the items is distributed evenly */
+        align-items: center;
+        /* it means the items will be centered along the cross axis (vertically for row, horizontally for column)  */
+
+        margin-top: 30px;
+        height: 70px;
+        border-width: 2px;
+        border-style: solid;
+        border-color: gray;
+      "
+    >
+      <!-- flexbox is called flexbox because it allows for flexible box layout. -->
+      <div style="background-color: lightblue; width: 100px">100px</div>
+      <div style="background-color: lightpink; width: 100px">100px</div>
+      <div style="background-color: lightgreen; width: 100px">100px</div>
+    </div>
+  </body>
+</html>
+<!-- Grid vs Flexbox: Grid's layout is more rigid whereas Flexbox has flexible layout (we can adjust the size of the elements here and also the order. the elements carry their own dimensions with them, because here we can control the size of each element individually , whereas in grid we have a more structured approach, we first define the grid structure and then place the elements within it, but if we change the order, the elements will adjust accordingly, and the sizewill be determined by the defined structure)
+ lets explain the above thing with a example of youtube homepage. the youtube homepage is a 2-dimensional layout, it has rows and columns, so it is better to use grid for that. but if we want to create a navigation bar, then it is better to use flexbox for that, because it is a 1-dimensional layout. also in grid the elements are aligned better, and no extra spacing is added between them, but in flexbox there can be some extra spacing between elements if not handled properly. 
+ grid is preferable for 2-dimensional layouts (both rows and columns) , whereas flexbox is preferable for 1-dimensional layouts (either row or column). In grid we can control both rows and columns, but in flexbox we can only control either rows or columns at a time. Also in grid the elements are aligned better, and no extra spacing is added between them, but in flexbox there can be some extra spacing between elements if not handled properly.
+
+Grid is better for 2-dimensional layouts (both rows and columns) , whereas
+Flexbox is better for 1-dimensional layouts (either row or column). In grid we
+can control both rows and columns, but in flexbox we can only control either
+rows or columns at a time. Also in grid the elements are aligned better, and no
+extra spacing is added between them, but in flexbox there can be some extra
+spacing between elements if not handled properly. -->

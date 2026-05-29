@@ -1,0 +1,118 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Position-Practice</title>
+  </head>
+  <body style="height: 3000px; padding-top: 60px; padding-left: 80px">
+    <div
+      style="
+        background-color: black;
+        color: white;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 50px;
+
+        /* position: fixed means the element will be positioned relative to the viewport, and it will stay in the same place even if the user scrolls. also top, left, bottom, right will have an effect on it. also it is not part of the normal document flow, and hence not taking up space, its in z axis, another dimension, on top.
+        left: 50px; means the element will be 50 pixels from the left edge of the viewport, right: 50px; means the element will be 50 pixels from the right edge of the viewport, top: 50px; means the element will be 50 pixels from the top edge of the viewport, bottom: 50px; means the element will be 50 pixels from the bottom edge of the viewport. also if we set both left and right, the element will get stretched */
+
+        z-index: 100;
+        /* z-index is used to specify the stack order of elements. an element with a higher z-index will be in front of an element with a lower z-index. also it only works on positioned elements (position: absolute, position: relative, position: fixed, position: sticky) . also default z-index is 0 , we are setting it to 100, because we want this element to be on top(ront of everyone) of others */
+      "
+    >
+      header (position:fixed)
+    </div>
+
+    <div
+      style="
+        background-color: green;
+        color: white;
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        top: 50px;
+        width: 72px;
+      "
+    >
+      sidebar (p:fixed)
+
+      <div
+        style="
+          background-color: red;
+          position: absolute;
+
+          /* Now this is position absolute, but it is inside a fixed element, hence it will be positioned relative to the sidebar(which is its nearest positioned ancestor), and generally is absolute is inside body,then it is scrollable with the content, but here since absolute is insside a fixed element, which does not scrolls, hence the content inside it also does not scrolls. */
+          top: 0;
+          right: 10px;
+          top: 50px;
+        "
+      >
+        p:absolute
+      </div>
+
+      <div
+        style="
+          background-color: red;
+          position: absolute;
+
+          /* this is another absolute inside fixed. we are using to make a close button at corner. position absolute is mostly used for this */
+          top: 0;
+          right: 0;
+        "
+      >
+        X
+      </div>
+    </div>
+
+    <div
+      style="
+        background-color: red;
+        position: absolute;
+
+        /* difference between absolute and fixed position is that absolute is positioned relative to its nearest positioned ancestor, while fixed is positioned relative to the viewport . or fixed is placed in the browser window (meaans its fixed even when we scroll), and absolute is placed on the page (scrolls with the content) */
+        top: 0;
+        right: 10px;
+        top: 50px;
+      "
+    >
+      p:absolute
+    </div>
+
+    <div
+      style="
+        background-color: lightblue;
+        height: 200px;
+        width: 200px;
+        position: static; /* by default it is static, it means the element will be positioned according to the normal flow of the document, and top, bottom, left, right properties will not have any effect on it. */
+      "
+    >
+      div1
+    </div>
+    <div
+      style="
+        background-color: lightcoral;
+        height: 200px;
+        width: 200px;
+        position: relative;
+      "
+    >
+      <div
+        style="
+          background-color: red;
+          position: absolute;
+
+          /* if we put absolute inside a relative element, it will be positioned relative to the relative element. also position: relative displays the element normally (unlike fixed: which fixes). so position relative is done to create a positioning context for absolutely positioned child elements. */
+
+          /*so basically two ways:- put absolute inside fixed or put absolute inside relative, both will work, but the difference is that in first case, the absolute element will not scroll with the content (since the whoole content is fixed), while in second case, the absolute element will scroll with the content. */
+          top: 0;
+          right: 10px;
+          top: 50px;
+        "
+      >
+        p:absolute inside relative (div2)
+      </div>
+      div2
+    </div>
+  </body>
+</html>
